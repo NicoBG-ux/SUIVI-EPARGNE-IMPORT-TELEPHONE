@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Suivi Épargne",
+    "slug": "epargne",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "26d5f97a-406a-4f2a-8112-675a56d2e183"
+      }
+    },
+    "owner": "nico03200"
+  }
+}
